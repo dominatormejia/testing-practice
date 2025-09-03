@@ -1,3 +1,3 @@
-# Template
+# Testing Pratice
 
-Template for basic projects
+Testing Practice using Jest for the Odin Project
